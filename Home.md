@@ -13,4 +13,4 @@ SensiTHING is an Arm®-based high-performance System on Module (SoM) ideal for s
 See [product brief]() for a summary of product features and benefits.
 
 ### Featured Products
-[Analog Devices ADuCM4050](): Ultra low power ARM® Cortex®-M4F MCU with integrated power management
+[Analog Devices ADPD188BI](): optical module for smoke detection which includes two LEDs, photodiode, and Analog Front-End (AFE) integrated together in a single package 
