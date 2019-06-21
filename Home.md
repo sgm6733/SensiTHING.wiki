@@ -6,4 +6,11 @@ SensiTHING is an Arm®-based high-performance System on Module (SoM) ideal for s
 ### Product photo
 <img src="" width="600" />  
 
-### Block Diagram
+### Block Diagram  
+
+
+### Further Details
+See [product brief]() for a summary of product features and benefits.
+
+### Featured Products
+[Analog Devices ADuCM4050](): Ultra low power ARM® Cortex®-M4F MCU with integrated power management
