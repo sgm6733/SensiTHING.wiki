@@ -7,6 +7,7 @@ SensiTHING is an Arm®-based high-performance System on Module (SoM) ideal for s
 <img src="" width="600" />  
 
 ### Block Diagram  
+![](https://github.com/sgm6733/SensiTHING/blob/master/images/SensiThing-BlockDiagram.png)  
 
 
 ### Further Details
