@@ -13,4 +13,8 @@ SensiTHING is an Arm®-based high-performance System on Module (SoM) ideal for s
 See [product brief]() for a summary of product features and benefits.
 
 ### Featured Products
-[Analog Devices ADPD188BI](): Optical module for smoke detection which includes two LEDs, photodiode, and Analog Front-End (AFE) integrated together in a single package 
+[Analog Devices ADPD188BI](): Optical module for smoke detection which includes two LEDs, photodiode, and Analog Front-End (AFE) integrated together in a single package  
+[Analog Devices ADXL362](): Low-power 3-axis accelerometer  
+[Analog Devices ADT7420](): Temperature sensor with ±0.25 °C accurate  
+[Silicon Labs Si7006-A20](): Humidity sensor
+
