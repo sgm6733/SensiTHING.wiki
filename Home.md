@@ -18,6 +18,6 @@ See [product brief]() for a summary of product features and benefits.
 [Analog Devices ADT7420](https://www.arrow.com/en/products/search?cat=&q=ADT7420&r=true): ±0.25°C accurate temperature sensor  
 [Silicon Labs Si7006-A20](https://www.arrow.com/en/products/search?cat=&q=Si7006-A20&r=true): Humidity sensor  
 
-## SensiTHING Development Kit  
+# SensiTHING Development Kit  
 Find information about the SensiTHING Development Kit [here]()
 
